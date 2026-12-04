@@ -35,6 +35,7 @@ for p in p_list:
     plt.axhline(limit, color=line.get_color(), linestyle="--", alpha=0.5)
 
 plt.xscale("log")
+plt.yscale("log")
 plt.xlabel("Локальное ускорение S (число ядер / ускорение параллельной части)")
 plt.ylabel("Итоговое ускорение системы (Speedup)")
 plt.title("Закон Амдала (Amdahl's Law)")
